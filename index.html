@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Reuniões</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="login-screen" class="login-screen">
+        <div class="login-box">
+            <h1>Entrar</h1>
+            <label for="username">Login</label>
+            <input id="username" type="text" placeholder="Login">
+            <label for="password">Senha</label>
+            <input id="password" type="password" placeholder="Senha">
+            <button id="login-button">Entrar</button>
+            <p id="login-error" class="error"></p>
+        </div>
+    </div>
+    <div id="app" class="app">
+        <div class="app-header">
+            <h1>Agenda de Reuniões</h1>
+            <button id="logout-button" class="logout-button">Sair</button>
+        </div>
+        <div id="calendar"></div>
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h3>Editar anotações para <span id="modal-date"></span></h3>
+                <textarea id="event-text" rows="5" placeholder="Digite suas reuniões ou notas, uma por linha..."></textarea>
+                <button id="save-event">Salvar</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
